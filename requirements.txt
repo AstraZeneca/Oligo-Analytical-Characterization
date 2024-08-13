@@ -1,0 +1,11 @@
+html5lib==1.1
+importlib_metadata==8.0.0
+matplotlib==3.9.1
+numpy==2.0.1
+pandas==2.2.2
+pdfkit==1.0.0
+PyPDF2==3.0.1
+pywin32==306
+setuptools==57.4.0
+tabula_py==2.9.3
+xlrd==2.0.1
