@@ -16,7 +16,8 @@ Two kinds of reports are created per sample run sequence: An individual report p
 Kathrin Stavenhagen, Kathrin.stavenhagen@astrazeneca.com
 
 ## Reference
-*to be added after publication*
+Rapid and Flexible Analytical Characterization of Oligonucleotides in Early Drug Discovery
+https://doi.org/10.1016/j.chroma.2025.466517
 
 ## License
 * Apache 2.0
